@@ -19,6 +19,7 @@ import {
   Package,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { InquiryForm } from "@/components/inquiry-form";
 
 const PHONE = "053-719-3790";
 const PHONE_LINK = "tel:0537193790";
@@ -167,7 +168,7 @@ function StatCard({
 
 function ComparisonCell({ value }: { value: boolean | "vague" }) {
   if (value === "vague") {
-    return <span className="text-sm font-medium text-amber-600">{"애매"}</span>;
+    return <span className="text-sm font-medium text-amber-600">{"????"}</span>;
   }
   return value ? (
     <CheckCircle className="mx-auto size-6 text-green-500" />
@@ -198,6 +199,7 @@ export default function Home() {
     { href: "#features", label: "\uac15\uc810" },
     { href: "#lineup", label: "\uba54\ub274" },
     { href: "#reviews", label: "\ud6c4\uae30" },
+    { href: "#inquiry", label: "\uc0c1\ub2f4" },
     { href: "#contact", label: "\ubb38\uc758" },
   ];
 
@@ -206,7 +208,7 @@ export default function Home() {
       <header className="fixed top-0 right-0 left-0 z-50 border-b border-orange-100 bg-white/95 backdrop-blur-md">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
           <a href="#" className="text-xl font-bold text-[#FF6B2B]">
-            {"매일한상"}
+            {"????????"}
           </a>
           <nav className="hidden items-center gap-6 md:flex">
             {navLinks.map((link) => (
@@ -224,7 +226,7 @@ export default function Home() {
             >
               <a href={PHONE_LINK}>
                 <Phone className="size-4" />
-                {"문의하기"}
+                {"???????"}
               </a>
             </Button>
           </nav>
@@ -232,7 +234,7 @@ export default function Home() {
             type="button"
             className="md:hidden"
             onClick={() => setMenuOpen(!menuOpen)}
-            aria-label={"메뉴"}
+            aria-label={"?????"}
           >
             {menuOpen ? <X className="size-6" /> : <Menu className="size-6" />}
           </button>
@@ -274,16 +276,16 @@ export default function Home() {
         <div className="absolute inset-0 bg-black/55" />
         <div className="relative z-10 mx-auto max-w-4xl px-4 text-center text-white">
           <p className="mb-4 inline-block rounded-full bg-[#FF6B2B] px-4 py-1 text-sm font-medium">
-            {"대구 프리미엄 도시락"}
+            {"???? ???????? ??????"}
           </p>
           <h1 className="text-3xl leading-tight font-bold md:text-5xl lg:text-6xl">
-            {"공장에서 나온 도시락 말고"},
+            {"?????????? ?????? ?????? ??"},
             <br />
-            <span className="text-[#FF6B2B]">{"사장이 직접 만든"}</span>{" "}
+            <span className="text-[#FF6B2B]">{"??????? ??? ?????"}</span>{" "}
             \ub3c4\uc2dc\ub77d
           </h1>
           <p className="mt-6 text-lg text-gray-200 md:text-xl">
-            {"대구 직장인"} 200\uacf3\uc774 \uc120\ud0dd\ud55c \uc774\uc720\uac00 \uc788\uc2b5\ub2c8\ub2e4
+            {"???? ?????"} 200\uacf3\uc774 \uc120\ud0dd\ud55c \uc774\uc720\uac00 \uc788\uc2b5\ub2c8\ub2e4
           </p>
           <Button
             asChild
@@ -292,14 +294,14 @@ export default function Home() {
           >
             <a href={PHONE_LINK}>
               <Phone className="size-5" />
-              {"전화 문의"} {PHONE}
+              {"????? ???"} {PHONE}
             </a>
           </Button>
           <a
             href="#stats"
             className="mt-12 flex flex-col items-center text-white/70 transition-colors hover:text-white"
           >
-            <span className="text-sm">{"더 알아보기"}</span>
+            <span className="text-sm">{"?? ????????"}</span>
             <ChevronDown className="mt-1 size-5 animate-bounce" />
           </a>
         </div>
@@ -308,10 +310,10 @@ export default function Home() {
       <section id="stats" ref={statsRef} className="bg-white py-16">
         <div className="mx-auto max-w-6xl px-4">
           <h2 className="mb-2 text-center text-2xl font-bold md:text-3xl">
-            {"숫자로 보는 신뢰"}
+            {"???????? ???? ????"}
           </h2>
           <p className="mb-12 text-center text-gray-500">
-            {"식자재 파트너"}: \uc0bc\uc131\uc6e8\uc2a4\ud1a0\ub9ac \u00b7
+            {"????????? ?????????"}: \uc0bc\uc131\uc6e8\uc2a4\ud1a0\ub9ac \u00b7
             \ud604\ub300\uadf8\ub9b0\ud478\ub4dc \u00b7 \ub3d9\uc6d0\ud648\ud478\ub4dc
           </p>
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-3">
@@ -322,10 +324,10 @@ export default function Home() {
           <div className="mt-12 flex flex-wrap items-center justify-center gap-4 rounded-2xl border border-orange-100 bg-[#FFF8F0] p-6">
             <Truck className="size-8 text-[#FF6B2B]" />
             <p className="text-center text-sm text-gray-700 md:text-base">
-              <strong className="text-[#FF6B2B]">{"삼성웨스토리"}</strong>{" "}
-              \u00b7 <strong className="text-[#FF6B2B]">{"현대그린푸드"}</strong>{" "}
-              \u00b7 <strong className="text-[#FF6B2B]">{"동원홈푸드"}</strong>
-              {"에서 매일 아침 신선한 식재료를 받습니다"}
+              <strong className="text-[#FF6B2B]">{"????????????????"}</strong>{" "}
+              \u00b7 <strong className="text-[#FF6B2B]">{"??????????????"}</strong>{" "}
+              \u00b7 <strong className="text-[#FF6B2B]">{"??????????????"}</strong>
+              {"?????? ?? ???? ????????? ????????? ???????????"}
             </p>
           </div>
         </div>
@@ -340,24 +342,24 @@ export default function Home() {
                   <div className="mx-auto mb-4 flex size-24 items-center justify-center rounded-full bg-[#FF6B2B]/20">
                     <Heart className="size-12 text-[#FF6B2B]" />
                   </div>
-                  <p className="text-sm text-gray-500">{"사장님 사진"}</p>
+                  <p className="text-sm text-gray-500">{"????????? ?????"}</p>
                 </div>
               </div>
             </div>
             <div>
               <h2 className="text-3xl font-bold md:text-4xl">
-                {"저는 매일 새벽에 일어납니다"}
+                {"????? ?? ??????? ?????????????"}
               </h2>
               <div className="mt-6 space-y-4 leading-relaxed text-gray-700">
-                <p>{"대기업 급식회사의 공장식 도시락이 싫었습니다"}.</p>
-                <p>{"직접 먹고 싶은 도시락을 만들기 위해 시작했습니다"}.</p>
+                <p>{"??????? ????????????? ??????? ??????? ???????????????"}.</p>
+                <p>{"??? ?? ????? ???????? ?????? ?????? ??????????????????"}.</p>
                 <p>
-                  {"삼성웨스토리"}, \ud604\ub300\uadf8\ub9b0\ud478\ub4dc, \ub3d9\uc6d0\ud648\ud478\ub4dc\uc5d0\uc11c
+                  {"????????????????"}, \ud604\ub300\uadf8\ub9b0\ud478\ub4dc, \ub3d9\uc6d0\ud648\ud478\ub4dc\uc5d0\uc11c
                   <br />
-                  {"매일 아침 신선한 식재료를 받아 직접 조리합니다"}.
+                  {"?? ???? ????????? ????????? ????? ??? ???????????"}.
                 </p>
                 <p className="text-lg font-semibold text-[#FF6B2B]">
-                  {"사장이 직접 만들고"}, \uc0ac\uc7a5\uc774 \uc9c1\uc811 \ucc45\uc784\uc9d1\ub2c8\ub2e4.
+                  {"??????? ??? ??????"}, \uc0ac\uc7a5\uc774 \uc9c1\uc811 \ucc45\uc784\uc9d1\ub2c8\ub2e4.
                 </p>
               </div>
             </div>
@@ -368,23 +370,23 @@ export default function Home() {
       <section id="compare" className="bg-white py-20">
         <div className="mx-auto max-w-4xl px-4">
           <h2 className="mb-4 text-center text-3xl font-bold">
-            {"대기업 급식"} vs \ub9e4\uc77c\ud55c\uc0c1
+            {"??????? ?????"} vs \ub9e4\uc77c\ud55c\uc0c1
           </h2>
           <p className="mb-12 text-center text-gray-500">
-            {"왜 대구 직장인"} 200\uacf3\uc774 \ub9e4\uc77c\ud55c\uc0c1\uc744 \uc120\ud0dd\ud588\uc744\uae4c\uc694?
+            {"??? ???? ?????"} 200\uacf3\uc774 \ub9e4\uc77c\ud55c\uc0c1\uc744 \uc120\ud0dd\ud588\uc744\uae4c\uc694?
           </p>
           <div className="overflow-hidden rounded-2xl border-2 border-[#FF6B2B] shadow-lg">
             <table className="w-full">
               <thead>
                 <tr className="bg-[#FF6B2B] text-white">
                   <th className="px-4 py-4 text-left text-sm font-medium md:text-base">
-                    {"항목"}
+                    {"????"}
                   </th>
                   <th className="px-4 py-4 text-center text-sm font-medium md:text-base">
-                    {"대기업 급식"}
+                    {"??????? ?????"}
                   </th>
                   <th className="bg-[#e55a1f] px-4 py-4 text-center text-sm font-bold md:text-base">
-                    {"매일한상"}
+                    {"????????"}
                   </th>
                 </tr>
               </thead>
@@ -414,7 +416,7 @@ export default function Home() {
       <section id="features" className="py-20">
         <div className="mx-auto max-w-6xl px-4">
           <h2 className="mb-12 text-center text-3xl font-bold">
-            {"매일한상만의 강점"}
+            {"???????????? ???"}
           </h2>
           <div className="grid gap-8 md:grid-cols-3">
             {FEATURES.map((feature) => (
@@ -439,10 +441,10 @@ export default function Home() {
       <section id="lineup" className="bg-white py-20">
         <div className="mx-auto max-w-6xl px-4">
           <h2 className="mb-4 text-center text-3xl font-bold">
-            {"매일한상의 메뉴 라인업"}
+            {"?????????? ????? ?????"}
           </h2>
           <p className="mb-12 text-center text-gray-500">
-            {"직장인 점심부터 행사·위탁급식까지"}, \ud55c \uacf3\uc5d0\uc11c \ud574\uacb0\ud558\uc138\uc694
+            {"????? ????????? ??????????????????????"}, \ud55c \uacf3\uc5d0\uc11c \ud574\uacb0\ud558\uc138\uc694
           </p>
 
           <div className="mb-8 grid gap-6 md:grid-cols-2">
@@ -450,16 +452,16 @@ export default function Home() {
               <div className="relative h-56 md:h-64">
                 <Image
                   src="https://images.unsplash.com/photo-1533777857889-11be63a1910a?w=800&q=80"
-                  alt={"한상도시락"}
+                  alt={"????????????"}
                   fill
                   className="object-cover"
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
               </div>
               <div className="p-6">
-                <h3 className="text-2xl font-bold text-[#FF6B2B]">{"한상도시락"}</h3>
+                <h3 className="text-2xl font-bold text-[#FF6B2B]">{"????????????"}</h3>
                 <p className="mt-3 leading-relaxed text-gray-700">
-                  {"매일 바뀌는 메뉴"}, \uc601\uc591\uc0ac\uac00 \uc124\uacc4\ud55c \uade0\ud615 \uc7a1\ud78c \ud55c \ub07c.
+                  {"?? ???????? ?????"}, \uc601\uc591\uc0ac\uac00 \uc124\uacc4\ud55c \uade0\ud615 \uc7a1\ud78c \ud55c \ub07c.
                   \uc624\ube10 \uc694\ub9ac\ub85c \ub354 \uac74\uac15\ud558\uac8c.
                 </p>
               </div>
@@ -468,16 +470,16 @@ export default function Home() {
               <div className="relative h-56 md:h-64">
                 <Image
                   src="https://images.unsplash.com/photo-1512621773951-a545e450b4d5?w=800&q=80"
-                  alt={"샐러밀"}
+                  alt={"????????"}
                   fill
                   className="object-cover"
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
               </div>
               <div className="p-6">
-                <h3 className="text-2xl font-bold text-[#FF6B2B]">{"샐러밀"}</h3>
+                <h3 className="text-2xl font-bold text-[#FF6B2B]">{"????????"}</h3>
                 <p className="mt-3 leading-relaxed text-gray-700">
-                  {"신선한 재료로 만든 프리미엄 샐러드"}. \uac74\uac15\ud55c
+                  {"????????? ??????? ????? ???????? ?????????"}. \uac74\uac15\ud55c
                   \ub2e4\uc774\uc5b4\ud2b8 \uc2dd\ub2e8\uc744 \ucc45\uc784\uc9d1\ub2c8\ub2e4.
                 </p>
               </div>
@@ -500,7 +502,7 @@ export default function Home() {
           </div>
 
           <h3 className="mt-16 mb-8 text-center text-2xl font-bold">
-            {"오늘의 메뉴 예시"}
+            {"???????? ????? ??????"}
           </h3>
           <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-6">
             {MENU_IMAGES.map((menu) => (
@@ -528,7 +530,7 @@ export default function Home() {
 
       <section id="reviews" className="py-20">
         <div className="mx-auto max-w-6xl px-4">
-          <h2 className="mb-12 text-center text-3xl font-bold">{"고객 후기"}</h2>
+          <h2 className="mb-12 text-center text-3xl font-bold">{"?? ????"}</h2>
           <div className="grid gap-6 md:grid-cols-3">
             {REVIEWS.map((review) => (
               <div
@@ -547,7 +549,7 @@ export default function Home() {
                   &ldquo;{review.text}&rdquo;
                 </p>
                 <p className="mt-4 text-sm font-medium text-[#FF6B2B]">
-                  {"—"} {review.author}
+                  {"???"} {review.author}
                 </p>
               </div>
             ))}
@@ -555,10 +557,22 @@ export default function Home() {
         </div>
       </section>
 
+      <section id="inquiry" className="bg-[#FFF8F0] py-20">
+        <div className="mx-auto max-w-2xl px-4">
+          <h2 className="mb-2 text-center text-3xl font-bold">
+            {"\ubb34\ub8cc \uc0c1\ub2f4 \uc2e0\uccad"}
+          </h2>
+          <p className="mb-8 text-center text-gray-500">
+            {"\uc810\uc2ec \ub3c4\uc2dc\ub77d, \uba54\ub274, \uc778\uc6d0 \ub4f1 \uad81\uae08\ud55c \uc810\uc744 \ub0a8\uaca8\uc8fc\uc2dc\uba74 \ube60\ub974\uac8c \ub2f5\ubcc0\ub4dc\ub9bd\ub2c8\ub2e4."}
+          </p>
+          <InquiryForm />
+        </div>
+      </section>
+
       <section id="contact" className="bg-[#FF6B2B] py-20 text-white">
         <div className="mx-auto max-w-4xl px-4 text-center">
           <h2 className="text-2xl font-bold md:text-4xl">
-            {"전화 한 통이면 내일 점심부터 시작됩니다"}
+            {"????? ??? ????? ???? ????????? ?????????????"}
           </h2>
           <a
             href={PHONE_LINK}
@@ -568,7 +582,7 @@ export default function Home() {
           </a>
           <div className="mt-6 flex items-center justify-center gap-2 text-white/90">
             <Clock className="size-5" />
-            <span>{"영업시간"}: \ud3c9\uc77c 09:00 - 18:00</span>
+            <span>{"???????????"}: \ud3c9\uc77c 09:00 - 18:00</span>
           </div>
           <Button
             asChild
@@ -578,7 +592,7 @@ export default function Home() {
           >
             <a href={PHONE_LINK}>
               <Phone className="size-5" />
-              {"지금 전화하기"}
+              {"???? ?????????"}
             </a>
           </Button>
         </div>
@@ -588,15 +602,15 @@ export default function Home() {
         <div className="mx-auto max-w-6xl px-4">
           <div className="grid gap-8 md:grid-cols-3">
             <div>
-              <p className="text-xl font-bold text-[#FF6B2B]">{"매일한상"}</p>
+              <p className="text-xl font-bold text-[#FF6B2B]">{"????????"}</p>
               <p className="mt-2 text-sm text-gray-500">
-                {"사장이 직접 만들고 직접 배달하는"}
+                {"??????? ??? ?????? ??? ??????????"}
                 <br />
-                {"대구 프리미엄 도시락"}
+                {"???? ???????? ??????"}
               </p>
             </div>
             <div>
-              <p className="font-semibold">{"연락처"}</p>
+              <p className="font-semibold">{"??????"}</p>
               <a
                 href={PHONE_LINK}
                 className="mt-2 flex items-center gap-2 text-[#FF6B2B] hover:underline"
@@ -606,13 +620,13 @@ export default function Home() {
               </a>
               <p className="mt-2 flex items-center gap-2 text-sm text-gray-600">
                 <Clock className="size-4" />
-                {"평일"} 09:00 - 18:00
+                {"???"} 09:00 - 18:00
               </p>
             </div>
             <div>
-              <p className="font-semibold">{"주소"}</p>
+              <p className="font-semibold">{"????"}</p>
               <p className="mt-2 text-sm text-gray-600">
-                {"대구광역시"} (\uc0c1\uc138 \uc8fc\uc18c \ubb38\uc758 \uc2dc \uc548\ub0b4)
+                {"????????????"} (\uc0c1\uc138 \uc8fc\uc18c \ubb38\uc758 \uc2dc \uc548\ub0b4)
               </p>
             </div>
           </div>
